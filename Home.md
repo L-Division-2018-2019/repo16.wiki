@@ -10,9 +10,9 @@ Searching through internet, YouTube videos, journals, patents, local shops and o
 
 2. What are the existing solutions to the problem?
 
-QUIETER - We should work on making a quieter paper cutting machine.Machines currently in market make a lot of noise and it may harm the hearing ability of workers.
+QUIETER - We should work on making a quieter paper cutting machine.Machines currently in market make a lot of noise and it may harm the hearing ability of workers.[2]
 
-SAFETY - Use fixed or interlocked guards, or presence sensing devices, to prevent access to clamp and blade.Ensure adequate lightning .
+SAFETY - Use fixed or interlocked guards, or presence sensing devices, to prevent access to clamp and blade.Ensure adequate lightning .[2]
 
 MAINTENANCE - 
 
