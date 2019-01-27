@@ -52,6 +52,8 @@ The handle is fixed to the crank (sprocket). If the handle is rotated,
 
 4. When the cam pin is in extreme top position i.e. disengage position, the crank shaft will be at extreme right  position. Hence the cutter is in partial cutting position and the spring will be in partial tension. Thus the  paper cutting is achieved by the above four process of the Geneva and cutter.
 
+### **RESOURCES**
+
 
 [1]. http://learnmech.com/automatic-paper-cutting-machine-using/
 
