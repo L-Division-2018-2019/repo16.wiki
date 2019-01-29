@@ -12,8 +12,8 @@ PAPER CUTTING MACHINE
 
  This machine  is also used to cut the various kind of paper products, plastic, thin film, leather, slice of  nonferrous metal etc. This system can be applicable in paper cutting industry and proves how it can be a low cost  solution in the production practice.[1]
 
-[Paper](![Paper Cutting Machine](https://www.google.co.in/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwihxue6vpLgAhVUWH0KHR1JAYcQjRx6BAgBEAU&url=%2Furl%3Fsa%3Di%26rct%3Dj%26q%3D%26esrc%3Ds%26source%3Dimages%26cd%3D%26ved%3D%26url%3Dhttps%253A%252F%252Fsalvagespace.com%252Fclassified%252F70%252Fhydraulic-paper-cutting-machine-20-inches%26psig%3DAOvVaw3oi7LWG-H9RiX8_QJbOq20%26ust%3D1548833949521820&psig=AOvVaw3oi7LWG-H9RiX8_QJbOq20&ust=1548833949521820))
-
+![Paper Cutting machine](https://salvagespace.com/uploads/classified/70/thumb143317277860572107_1_1000x700_hydraulic-paper-cutting-machine-20-inches-delhi.jpg)
+                                 <p> Paper Cutting Machine</p>
 ![Paper Cutting Machine](https://www.google.co.in/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwihxue6vpLgAhVUWH0KHR1JAYcQjRx6BAgBEAU&url=%2Furl%3Fsa%3Di%26rct%3Dj%26q%3D%26esrc%3Ds%26source%3Dimages%26cd%3D%26ved%3D%26url%3Dhttps%253A%252F%252Fsalvagespace.com%252Fclassified%252F70%252Fhydraulic-paper-cutting-machine-20-inches%26psig%3DAOvVaw3oi7LWG-H9RiX8_QJbOq20%26ust%3D1548833949521820&psig=AOvVaw3oi7LWG-H9RiX8_QJbOq20&ust=1548833949521820)
 
 1. What kind of information sources are to be searched?
