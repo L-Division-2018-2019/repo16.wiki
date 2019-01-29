@@ -66,10 +66,12 @@ The handle is fixed to the crank (sprocket). If the handle is rotated,
 
 <table style="width:90%">
 <tr>
-<th> hello </th>
+Components OR Parts Used
+<td> </td>
 </tr>
 <tr>
-<td> World </td>
+Mechanism/working Principle Identified 
+<td>  </td>
 </tr>
 </table>
 
