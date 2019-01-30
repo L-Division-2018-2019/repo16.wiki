@@ -9,7 +9,8 @@ Asking question is a integral part of the entire Design process.
 <td>**Useful**</td>
 </tr>
 <tr>
-<td>1.How will the machine be used \n
-2.what is the budget</td>
+<td><ul>How will the machine be used</ul>
+<ul>what is the budget</ul></td>
 <td>Identify client's objective</td>
 </tr>
+</table>
