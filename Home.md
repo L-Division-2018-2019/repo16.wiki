@@ -1,15 +1,21 @@
 
-# **                                        PAPER CUTTING MACHINE**
+#                                         PAPER CUTTING MACHINE
+
+## **Need Statement**
 
  A startup industry in KLE Tech park is interested in showcasing a miniature version of their new sheet metal  punching / cutting machine. The miniature machine will cut paper instead of sheet metal to show the working of the  machine. 
 
+## **Information Source**
+Internet and Youtube
+  
 
-  # **Gathering Pertinent Information**
-  To overcome problems automatic  paper cutting machine is designed, in order to reduce the time for marking and     cutting the papers.
-
+**## Existing Solutions**
+**### 1. Geneva Mechanism: **
  The design of paper cutting machine using Geneva mechanism is very useful to cut papers in equal and accurate  dimensions. Geneva drive is an indexing mechanism that converts the continuous motion into intermittent motion.  Due to the intermittent motion, the paper is moved between the time intervals of cutting periods. Then the paper  cutting is achieved by the crank and lever mechanism. The cutter will be back to its original position by the  spring effect.
 
  This machine  is also used to cut the various kind of paper products, plastic, thin film, leather, slice of  nonferrous metal etc. This system can be applicable in paper cutting industry and proves how it can be a low cost  solution in the production practice.[1]
+
+![](https://www.google.com/search?biw=1366&bih=657&tbm=isch&sa=1&ei=QaRRXKqcF5ft9QPCypXYAg&q=geneva+mechanism&oq=geneva+mech&gs_l=img.1.0.0l10.35993.40463..41640...0.0..0.204.1677.2j9j1......0....1..gws-wiz-img.....0..0i67.lI8dpLexpBc#imgrc=dQulwGy213FqDM:)
 
 ![Paper Cutting Machine](https://salvagespace.com/uploads/classified/70/thumb143317277860572107_1_1000x700_hydraulic-paper-cutting-machine-20-inches-delhi.jpg)
 
