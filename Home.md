@@ -14,7 +14,7 @@ Internet and Youtube
 ### **1. Geneva Mechanism**
  The design of paper cutting machine using Geneva mechanism is very useful to cut papers in equal and accurate  dimensions. Geneva drive is an indexing mechanism that converts the continuous motion into intermittent motion.  Due to the intermittent motion, the paper is moved between the time intervals of cutting periods. Then the paper  cutting is achieved by the crank and lever mechanism. The cutter will be back to its original position by the  spring effect.
 
-### **2. Quiter **
+### **2. Quiter**
 We should work on making a quieter paper cutting machine.Machines currently in market make a lot of noise and it may harm the hearing ability of workers.[2]
 
 ### **3. SAFETY** 
@@ -38,30 +38,30 @@ This machine  is also used to cut the various kind of paper products, plastic, t
 
     https://www.youtube.com/watch?v=M6Vu3OT-UKg
 
-## ** Components Of Projects** 
+## **Components Of Project**
 
  **GENEVA WHEEL**
  In our Geneva, the driven wheel has four slots and thus advances by one step of 90 degrees for each   rotation of the drive wheel. Hence the intermittent motion is achieved for 1/4 of the 360 degrees.
  
-** SPROCKETS**
+**SPROCKETS**
  A sprocket or sprocket-wheel is a profiled wheel with teeth, cogs, or even sprockets that mesh with a  chain. The sprockets are used for the power transmission between two shafts through the roller chain.
 
  **ROLLER CHAIN**
  Roller chain is the type of chain drive most commonly used for transmission of mechanical power  between two sprockets. It consists of a series of short cylindrical rollers held together by side links. It is  driven by a toothed wheel called a sprocket.
 
-** PAPER CUTTER **
+**PAPER CUTTER**
 A paper cutter is a tool, designed to cut the paper with a straight edge. Paper cutters vary in  size. This paper cutter is used as the oscillator in the four bar crank and lever mechanism.
 
-** COIL SPRING**
+**COIL SPRING**
  A coil spring, also known as a helical spring, is a mechanical element, which is typically used to  store energy and subsequently release it. This coil spring is used to bring the cutter to its original position.
 
-** SHAFT**
+**SHAFT**
  A shaft is a rotating machine element which is used to transmit power from one place to another. This  shaft form an integral part of the machine itself. The crank shaft is an example of machine shaft.
 
  **PAPER ROLLER**
  Paper roller is an element which is used to roll the paper while the intermittent motion. The paper  roller is used to feed the paper without any damage.
 
-## **WORKING PRINCIPLE **
+## **WORKING PRINCIPLE**
 
 The handle is fixed to the crank (sprocket). If the handle is rotated,
 
