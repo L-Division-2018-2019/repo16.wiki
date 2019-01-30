@@ -8,10 +8,4 @@ Asking question is a integral part of the entire Design process.
 <td><th>QUESTIONS</th></td>
 <td><th>USE</th></td>
 </tr>
-<tr>
-<td><ul>How will the machine be used</ul>
-<ul>How much can it cost</ul></td>
-<td>Client's objective</td>
-</tr>
 </table>
-
