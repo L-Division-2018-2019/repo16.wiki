@@ -14,7 +14,7 @@ PAPER CUTTING MACHINE
 
 ![Paper Cutting Machine](https://salvagespace.com/uploads/classified/70/thumb143317277860572107_1_1000x700_hydraulic-paper-cutting-machine-20-inches-delhi.jpg)
 
-                                     Paper Cutting Machine
+                                        Fig.1 Paper Cutting Machine
 
 
 1. What kind of information sources are to be searched?
