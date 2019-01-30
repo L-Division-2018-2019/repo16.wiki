@@ -5,7 +5,7 @@ The revised problem definition needs to make clear of what is a **must** in a de
 Asking question is a integral part of the entire Design process.
 <table>
 <tr>
-<td>**Question**</td>
+<td><th>**Question**</th></td>
 <td>**Useful**</td>
 </tr>
 <tr>
