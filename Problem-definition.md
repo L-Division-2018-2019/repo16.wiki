@@ -29,8 +29,8 @@ Asking question is a integral part of the entire Design process.
 <th>Requirements</th>
 </tr>
 <tr>
-<td>1. Based on the space required <td>
-<td> The machine should be of certain dimension<td>
+<td>1. Based on the space required </td>
+<td> The machine should be of certain dimension</td>
 </tr>
 <tr>
 <td>2. Based on the budget </td>
