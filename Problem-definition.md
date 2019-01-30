@@ -43,7 +43,7 @@ Asking question is a integral part of the entire Design process.
 <td> The machine should lie between Rs. 3000/- to Rs. 3500/-</td>
 </tr>
 <tr>
-<td>The types of Blades to be used </td>
+<td>3. The types of Blades to be used </td>
 <td> The machine should be safe to use</td>
 </tr>
 </table> 
