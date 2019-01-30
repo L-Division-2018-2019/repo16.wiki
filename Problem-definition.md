@@ -5,7 +5,11 @@ The revised problem definition needs to make clear of what is a **must** in a de
 Asking question is a integral part of the entire Design process.
 <table>
 <tr>
-<td><th>QUESTIONS</th></td>
-<td><th>USE</th></td>
+<th>Questions</th>
+<th>Use</th>
+</tr>
+<tr>
+<td><ul>How will the machine be used</ul><ul>What can be the budget</ul></td>
+<td>Client's Objective</td>
 </tr>
 </table>
