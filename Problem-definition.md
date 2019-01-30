@@ -12,4 +12,12 @@ Asking question is a integral part of the entire Design process.
 <td><ul>How will the machine be used</ul><ul>What can be the budget</ul></td>
 <td>Client's Objective</td>
 </tr>
-</table>
+<tr>
+<td><ul>How much space can it occupy</ul><ul>Will the machine be user friendly</ul></td>
+<td>Constraints</td>
+</tr>
+<tr>
+<td><ul>In what dimensions will the paper be cut</ul><ul>How many papers can it cut in a minute</ul></td>
+<td>Function</td>
+</tr>
+
