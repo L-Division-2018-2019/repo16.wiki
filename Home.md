@@ -14,7 +14,7 @@ Internet and Youtube
 ### **1. Geneva Mechanism**
  The design of paper cutting machine using Geneva mechanism is very useful to cut papers in equal and accurate  dimensions. Geneva drive is an indexing mechanism that converts the continuous motion into intermittent motion.  Due to the intermittent motion, the paper is moved between the time intervals of cutting periods. Then the paper  cutting is achieved by the crank and lever mechanism. The cutter will be back to its original position by the  spring effect.
 
-### **2. Quiter**
+### **2. QUIETER **
 We should work on making a quieter paper cutting machine.Machines currently in market make a lot of noise and it may harm the hearing ability of workers.[2]
 
 ### **3. SAFETY** 
@@ -61,7 +61,7 @@ A paper cutter is a tool, designed to cut the paper with a straight edge. Paper 
  **PAPER ROLLER**
  Paper roller is an element which is used to roll the paper while the intermittent motion. The paper  roller is used to feed the paper without any damage.
 
-## **WORKING PRINCIPLE**
+## **Working Principle**
 
 The handle is fixed to the crank (sprocket). If the handle is rotated,
 
