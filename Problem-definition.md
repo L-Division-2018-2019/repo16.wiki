@@ -36,5 +36,9 @@ Asking question is a integral part of the entire Design process.
 <td>2. Based on the budget </td>
 <td> The machine should lie between Rs. 3000/- to Rs. 3500/-</td>
 </tr>
+<tr>
+<td>The types of Blades to be used </td>
+<td> The machine should be safe to use</td>
+</tr>
 </table> 
 
