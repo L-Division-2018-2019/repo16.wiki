@@ -23,4 +23,18 @@ Asking question is a integral part of the entire Design process.
 </table>
 
 ## **Information Obtained**
+<table>
+<tr>
+<th>Observation</th>
+<th>Requirements</th>
+</tr>
+<tr>
+<td>1. Based on the space required <td>
+<td> The machine should be of certain dimension<td>
+</tr>
+<tr>
+<td>2. Based on the budget </td>
+<td> The machine should lie between Rs. 3000/- to Rs. 3500/-</td>
+</tr>
+</table> 
 
