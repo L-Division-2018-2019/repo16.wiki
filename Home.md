@@ -5,7 +5,7 @@ PAPER CUTTING MACHINE
  A startup industry in KLE Tech park is interested in showcasing a miniature version of their new sheet metal  punching / cutting machine. The miniature machine will cut paper instead of sheet metal to show the working of the  machine. 
 
 
-  # **Gathering Pertinent Information **
+  # **Gathering Pertinent Information**
   To overcome problems automatic  paper cutting machine is designed, in order to reduce the time for marking and     cutting the papers.
 
  The design of paper cutting machine using Geneva mechanism is very useful to cut papers in equal and accurate  dimensions. Geneva drive is an indexing mechanism that converts the continuous motion into intermittent motion.  Due to the intermittent motion, the paper is moved between the time intervals of cutting periods. Then the paper  cutting is achieved by the crank and lever mechanism. The cutter will be back to its original position by the  spring effect.
