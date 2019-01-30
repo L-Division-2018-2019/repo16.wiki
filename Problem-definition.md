@@ -3,6 +3,8 @@ This phase of Engineering Design has clients" need statement as input from which
 The revised problem definition needs to make clear of what is a **must** in a design? What is a **should**? And what is a **optional feature** in a design?
 
 Asking question is a integral part of the entire Design process.
-|command|description|
-|-------|-----------|
-|'git status'|List everything|
+<table>
+<tr>
+<td>How will the machine be used,what is the budget</td>
+<td>Identify client's objective</td>
+</tr>
