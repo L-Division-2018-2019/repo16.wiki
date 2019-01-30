@@ -16,7 +16,7 @@ Internet and Youtube
  This machine  is also used to cut the various kind of paper products, plastic, thin film, leather, slice of  nonferrous metal etc. This system can be applicable in paper cutting industry and proves how it can be a low cost  solution in the production practice.[1]
 
 
-![Fig. 1 Geneva Mechanism](https://www.google.com/search?biw=1366&bih=657&tbm=isch&sa=1&ei=QaRRXKqcF5ft9QPCypXYAg&q=geneva+mechanism&oq=geneva+mech&gs_l=img.1.0.0l10.35993.40463..41640...0.0..0.204.1677.2j9j1......0....1..gws-wiz-img.....0..0i67.lI8dpLexpBc#imgrc=dQulwGy213FqDM:.jpg)
+![Geneva Mechanism](https://www.google.com/url?sa=i&source=images&cd=&ved=2ahUKEwiCosivzJXgAhWObn0KHdANBMoQjRx6BAgBEAU&url=https%3A%2F%2Fwww.chegg.com%2Fhomework-help%2Fquestions-and-answers%2Fgeneva-mechanism-wheel-constant-clockwise-angular-velocity-2rad-s-1-find-angular-velocity--q1002414&psig=AOvVaw2cYrpg_Tpwqxa2XZswGuWF&ust=1548940781913800.jpg)
 
 
 
