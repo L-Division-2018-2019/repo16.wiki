@@ -91,8 +91,10 @@ After completing Phase 1.1, the problem statement is a follows:
 **Version 1.1:****"Design a paper cutting machine which is safe, affordable and user friendly."**
 
 ### ## **1.3 Identify constraints**
-1.Cost of the machine should not exceed Rs.3500
-2.The blades should not be exposed.
+1. Cost of the machine should not exceed Rs.3500
+2. The blades should not be exposed.
+
+
 
 Revised Problem Definition
 **Version 1.2:****Design a paper cutting machine which is safe, affordable and user friendly. Cost of the machine should not exceed Rs.3500 and the blades must not be exposed.**
