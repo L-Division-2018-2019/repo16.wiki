@@ -23,10 +23,6 @@ Use fixed or interlocked guards, or presence sensing devices, to prevent access 
 This machine  is also used to cut the various kind of paper products, plastic, thin film, leather, slice of  nonferrous metal etc. This system can be applicable in paper cutting industry and proves how it can be a low cost  solution in the production practice.[1]
 
 
-![Geneva Mechanism](https://www.google.com/url?sa=i&source=images&cd=&ved=2ahUKEwiCosivzJXgAhWObn0KHdANBMoQjRx6BAgBEAU&url=https%3A%2F%2Fwww.chegg.com%2Fhomework-help%2Fquestions-and-answers%2Fgeneva-mechanism-wheel-constant-clockwise-angular-velocity-2rad-s-1-find-angular-velocity--q1002414&psig=AOvVaw2cYrpg_Tpwqxa2XZswGuWF&ust=1548940781913800.jpg)
-
-
-
 ![Paper Cutting Machine](https://salvagespace.com/uploads/classified/70/thumb143317277860572107_1_1000x700_hydraulic-paper-cutting-machine-20-inches-delhi.jpg)
 
                                         Fig.1 Paper Cutting Machine
