@@ -28,32 +28,34 @@ The High Speed Rotary Paper Cutting Machine (Gear Type) is provided with One upt
 
 ## **DIY Projects**
 
-    https://nevonprojects.com/automatic-paper-cutting-machine-using-geneva-mechanism/
+    
+[https://nevonprojects.com/automatic-paper-cutting-machine-using-geneva-mechanism/](https://nevonprojects.com/automatic-paper-cutting-machine-using-geneva-mechanism/)
 
-    https://www.youtube.com/watch?v=M6Vu3OT-UKg
+
+ [  https://www.youtube.com/watch?v=M6Vu3OT-UKg](  https://www.youtube.com/watch?v=M6Vu3OT-UKg)   
 
 ## **Components Of Project**
 
  **GENEVA WHEEL**
- In our Geneva, the driven wheel has four slots and thus advances by one step of 90 degrees for each   rotation of the drive wheel. Hence the intermittent motion is achieved for 1/4 of the 360 degrees.
+ In our Geneva, the driven wheel has four slots and thus advances by one step of 90 degrees for each   rotation of the drive wheel. Hence the intermittent motion is achieved for 1/4 of the 360 degrees.[3]
  
 **SPROCKETS**
- A sprocket or sprocket-wheel is a profiled wheel with teeth, cogs, or even sprockets that mesh with a  chain. The sprockets are used for the power transmission between two shafts through the roller chain.
+ A sprocket or sprocket-wheel is a profiled wheel with teeth, cogs, or even sprockets that mesh with a  chain. The sprockets are used for the power transmission between two shafts through the roller chain.[3]
 
  **ROLLER CHAIN**
- Roller chain is the type of chain drive most commonly used for transmission of mechanical power  between two sprockets. It consists of a series of short cylindrical rollers held together by side links. It is  driven by a toothed wheel called a sprocket.
+ Roller chain is the type of chain drive most commonly used for transmission of mechanical power  between two sprockets. It consists of a series of short cylindrical rollers held together by side links. It is  driven by a toothed wheel called a sprocket.[3]
 
 **PAPER CUTTER**
-A paper cutter is a tool, designed to cut the paper with a straight edge. Paper cutters vary in  size. This paper cutter is used as the oscillator in the four bar crank and lever mechanism.
+A paper cutter is a tool, designed to cut the paper with a straight edge. Paper cutters vary in  size. This paper cutter is used as the oscillator in the four bar crank and lever mechanism.[3]
 
 **COIL SPRING**
- A coil spring, also known as a helical spring, is a mechanical element, which is typically used to  store energy and subsequently release it. This coil spring is used to bring the cutter to its original position.
+ A coil spring, also known as a helical spring, is a mechanical element, which is typically used to  store energy and subsequently release it. This coil spring is used to bring the cutter to its original position.[3]
 
 **SHAFT**
- A shaft is a rotating machine element which is used to transmit power from one place to another. This  shaft form an integral part of the machine itself. The crank shaft is an example of machine shaft.
+ A shaft is a rotating machine element which is used to transmit power from one place to another. This  shaft form an integral part of the machine itself. The crank shaft is an example of machine shaft.[3]
 
  **PAPER ROLLER**
- Paper roller is an element which is used to roll the paper while the intermittent motion. The paper  roller is used to feed the paper without any damage.
+ Paper roller is an element which is used to roll the paper while the intermittent motion. The paper  roller is used to feed the paper without any damage.[3]
 
 ## **Working Principle**
 
