@@ -18,18 +18,12 @@ Internet and Youtube
 
                                         Fig.1 Geneva mechanism
 
-**2. QUIETER **
-We should work on making a quieter paper cutting machine.Machines currently in market make a lot of noise and it may harm the hearing ability of workers.[2]
-
-### **3. SAFETY** 
-Use fixed or interlocked guards, or presence sensing devices, to prevent access to clamp and blade.Ensure adequate lightning .[2]
-
-This machine  is also used to cut the various kind of paper products, plastic, thin film, leather, slice of  nonferrous metal etc. This system can be applicable in paper cutting industry and proves how it can be a low cost  solution in the production practice.[1]
+## High Speed Rotary Paper Cutting Machine (Gear Type)
 
 
-![Paper Cutting Machine](https://salvagespace.com/uploads/classified/70/thumb143317277860572107_1_1000x700_hydraulic-paper-cutting-machine-20-inches-delhi.jpg)
+The High Speed Rotary Paper Cutting Machine (Gear Type) is provided with One uptp Five Reel stand for cutting duplex board, craft paper and non-voven. Gear sets are provided to cut at exact required sizes. The High Speed Rotary Paper Cutting Machine (Gear Type) is built with heavy cast iron side wall and the cutting knife is of W.P.S. with 2 H.P. D.C. drive motor and panel board OR A.C. motor and A.C. variable speed drive.[2]
 
-                                        Fig.2 Paper Cutting Machine
+![](http://www.hariindustries.org/images/products/HighSpeedRotaryPaperCuttingMachineGear.JPG)
 
 
 ## **DIY Projects**
