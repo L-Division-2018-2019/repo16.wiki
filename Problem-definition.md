@@ -21,11 +21,11 @@ Asking question is a integral part of the entire Design process.
 <td>Client's Objective</td>
 </tr>
 <tr>
-<td><ul>1.How much space can it occupy?</ul><ul>2.The machine should not have sharp edges?</ul><ul>3.What should be the maximum weight of the machine?</ul><ul>4.What should be the material of the machine?</ul></td>
+<td><ul>1.How much space can it occupy?</ul><ul>2.The machine should not have sharp edges?</ul><ul>3.What should be the maximum weight of the machine?</ul></td>
 <td>Constraints</td>
 </tr>
 <tr>
-<td><ul>1.In what dimensions will the paper be cut?</ul><ul>2.How many papers can it cut in a minute?</ul><ul>3.What will happen to the waste paper?</ul><ul>4.What types of paper can it cut?</ul></td>
+<td><ul>1.In what dimensions will the paper be cut?</ul><ul>2.How many papers can it cut in a minute?</ul><ul>3.What will happen to the waste paper?</ul><ul>4.Will it sense the entering of the paper?</ul></td>
 <td>Function</td>
 </tr>
 </table>
@@ -106,12 +106,13 @@ After completing Phase 1.1, the problem statement is a follows:
 
 
 
- **Version 1.1:"Design a paper cutting machine which is safe, affordable and user friendly."**
+ **Version 1.1:"Design a paper cutting machine which is safe and user friendly."**
 
 ### **1.3 Identify Constraints:**
 1. Cost of the machine should not exceed Rs.3500
 2. The blades should not be exposed.
-
+3. it should not exceed 2.5 kilograms.
+ 
 
 
 Revised Problem Definition
@@ -126,7 +127,9 @@ A function involves the following two components:
 
 Functions of the machine are:
 1. The machine should **cut** paper in any given dimension.
-2. It should  indicate the **completion** of the paper cutting process.
+2.  It should sense the entering of the paper.  
+3. It should  indicate the **completion** of the paper cutting process.
+4. It should finish cutting the paper in less than a 2 minutes.
 
 Revised problem definition:
 
