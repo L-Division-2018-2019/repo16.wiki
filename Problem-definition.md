@@ -49,7 +49,7 @@ Asking question is a integral part of the entire Design process.
 <td> The machine should be safe to use</td>
 </tr>
 <tr>
-<td>1. Based on the page dimension </td>
+<td>2. Based on the page dimension </td>
 <td> The machine should cut atleast 4 pieces of the paper</td>
 </tr>
 <tr>
