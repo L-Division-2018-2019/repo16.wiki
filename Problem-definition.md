@@ -67,7 +67,7 @@ Asking question is a integral part of the entire Design process.
 <table>
 <tr>
 <th>Goals</th>
-<th>Space</th>
+<th>User Friendly </th>
 <th>Cost Efficient</th>
 <th>Safe</th>
 <th>Score</th>
@@ -106,7 +106,7 @@ After completing Phase 1.1, the problem statement is a follows:
 
 
 
- **Version 1.1:"Design a paper cutting machine which is safe and user friendly."**
+ **Version 1.1:"Design a paper cutting machine which is safe, affordable  and user friendly."**
 
 ### **1.3 Identify Constraints:**
 1. Cost of the machine should not exceed Rs.3500
@@ -117,7 +117,7 @@ After completing Phase 1.1, the problem statement is a follows:
 
 Revised Problem Definition
 
-**Version 1.2: Design a paper cutting machine which is safe, affordable and user friendly. Cost of the machine should not exceed Rs.3500 and the blades must not be exposed.**
+**Version 1.2: Design a paper cutting machine which is safe, affordable and user friendly. The blades must not be exposed.**
 
 ### **1.4 Establish Function:**
 A specific action that a designed device or system is expected to do(perform).Functions should be considered 'what' the product does and not 'how' it does.
@@ -126,7 +126,7 @@ A function involves the following two components:
 * A noun representing the object on which the action verb takes place.
 
 Functions of the machine are:
-1. The machine should **cut** paper in any given dimension.
+1. The machine should **cut** paper in the entered dimension.
 2.  It should sense the entering of the paper.  
 3. It should  indicate the **completion** of the paper cutting process.
 4. It should finish cutting the paper in less than a 2 minutes.
