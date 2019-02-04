@@ -94,7 +94,11 @@ Asking question is a integral part of the entire Design process.
 <ul>1. Safety</ul>
 <ul>2. Budget</ul>
 <ul>3. User Friendly</ul>
+
+
 After completing Phase 1.1, the problem statement is a follows:
+
+
 
  **Version 1.1:"Design a paper cutting machine which is safe, affordable and user friendly."**
 
