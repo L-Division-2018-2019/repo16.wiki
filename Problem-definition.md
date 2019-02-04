@@ -130,7 +130,7 @@ Functions of the machine are:
 
 Revised problem definition:
 
-**Version 1.3: Design a paper cutting machine which is safe, affordable, user friendly and that can accept any kind of paper and can cut it in any given dimension. Cost of the machine should not exceed Rs.3500 and the blades must not be exposed.**
+**Version 1.3: Design a paper cutting machine which can cut the paper in the required dimension,whose blades are not exposed,tells the user when the paper is cut and the budget should not exceed Rs.3500 **
 
 
 
