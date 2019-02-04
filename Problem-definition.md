@@ -133,7 +133,7 @@ Functions of the machine are:
 
 Revised problem definition:
 
-**Version 1.3: Design a paper cutting machine which can cut the paper in the required dimension,whose blades are not exposed,tells the user when the paper is cut and the budget should not exceed Rs.3500**
+**Version 1.3: Design a paper cutting machine which can cut the paper in the required dimension.The blades must not be exposed,it should alert the user when the paper is cut and the budget should not exceed Rs.3500.**
 
 
 
