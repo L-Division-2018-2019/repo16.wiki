@@ -17,7 +17,7 @@ Asking question is a integral part of the entire Design process.
 <th>Use</th>
 </tr>
 <tr>
-<td><ul>1.How will the machine be used?</ul><ul>2.What can be the budget?</ul><ul>3.What age group will be using it?</ul><ul>4.Will the machine be portable?</ul><ul>Will the user feed the paper to the machine</ul></td>
+<td><ul>1.How will the machine be used?</ul><ul>2.What can be the budget?</ul><ul>3.What age group will be using it?</ul><ul>4.Will the machine be portable?</ul><ul>5.Will the user feed the paper to the machine?</ul></td>
 <td>Client's Objective</td>
 </tr>
 <tr>
