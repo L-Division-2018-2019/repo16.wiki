@@ -126,7 +126,7 @@ A function involves the following two components:
 
 Functions of the machine are:
 1. The machine should **cut** paper in any given dimension.
-2. It should the indicate the **completion** of the paper cutting process.
+2. It should  indicate the **completion** of the paper cutting process.
 
 Revised problem definition:
 
