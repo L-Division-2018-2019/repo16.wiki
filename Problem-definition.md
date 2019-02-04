@@ -6,7 +6,7 @@ Asking question is a integral part of the entire Design process.
 ## **Case Study**
 **1. Need Statement: "Paper Cutting Machine"**
 
-**2. Designers: **<ul>1.Rohit Kulkarni</ul><ul>2.Sajal Porwal</ul><ul>3.Sakshi Jha</ul><ul>4.Smrithi Rane</ul>
+**2. Designers:**<ul>1.Rohit Kulkarni</ul><ul>2.Sajal Porwal</ul><ul>3.Sakshi Jha</ul><ul>4.Smrithi Rane</ul>
 
 **3. Clients:** Sushma V
    
