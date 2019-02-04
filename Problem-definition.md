@@ -4,10 +4,10 @@ The revised problem definition needs to make clear of what is a **must** in a de
 Asking question is a integral part of the entire Design process.
 
 ## **Case Study**
-1. Need Statement:**"Paper Cutting Machine"**
-2. Designers:<ul>1.Rohit Kulkarni</ul><ul>2.Sajal Porwal</ul><ul>3.Sakshi Jha</ul><ul>4.Smrithi Rane</ul>
-3. Clients:
-4. Users:   
+**1. Need Statement:****"Paper Cutting Machine"**
+**2. Designers:**<ul>1.Rohit Kulkarni</ul><ul>2.Sajal Porwal</ul><ul>3.Sakshi Jha</ul><ul>4.Smrithi Rane</ul>
+**3. Clients:**Sushma V
+   
 
 <table>
 <tr>
@@ -15,7 +15,7 @@ Asking question is a integral part of the entire Design process.
 <th>Use</th>
 </tr>
 <tr>
-<td><ul>1.How will the machine be used?</ul><ul>2.What can be the budget?</ul><ul>3.What age group will be using it?</ul><ul>4.Will the machine be portable?</ul></td>
+<td><ul>1.How will the machine be used?</ul><ul>2.What can be the budget?</ul><ul>3.What age group will be using it?</ul><ul>4.Will the machine be portable?</ul><ul>Will the user feed the paper to the machine</ul></td>
 <td>Client's Objective</td>
 </tr>
 <tr>
@@ -65,7 +65,7 @@ Asking question is a integral part of the entire Design process.
 <th>Score</th>
 </tr>
 <tr>
-<th>Space</th>
+<th>User friendly</th>
 <td>X</td>
 <td>0</td>
 <td>0</td>
@@ -86,7 +86,10 @@ Asking question is a integral part of the entire Design process.
 <td>2</td>
 </tr>
 </table>
-
+## **Ranking the objectives:**
+<ul>Safety</ul>
+<ul>Budget</ul>
+<ul>User Friendly</ul>
 After completing Phase 1.1, the problem statement is a follows:
 
  **Version 1.1:"Design a paper cutting machine which is safe, affordable and user friendly."**
