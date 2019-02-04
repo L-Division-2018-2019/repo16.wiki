@@ -88,7 +88,7 @@ Asking question is a integral part of the entire Design process.
 </table>
 
 After completing Phase 1.1, the problem statement is a follows:
-## **Version 1.1:"Design a paper cutting machine which is safe, affordable and user friendly."**
+ **Version 1.1:"Design a paper cutting machine which is safe, affordable and user friendly."**
 
 ### **1.3 Identify Constraints:**
 1. Cost of the machine should not exceed Rs.3500
