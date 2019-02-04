@@ -96,7 +96,7 @@ Asking question is a integral part of the entire Design process.
 </table>
 
 
-** Ranking the objectives:**
+**Ranking the objectives:**
 <ul>1. Safety</ul>
 <ul>2. Budget</ul>
 <ul>3. User Friendly</ul>
