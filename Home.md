@@ -21,9 +21,11 @@ Internet and Youtube
 ## High Speed Rotary Paper Cutting Machine (Gear Type)
 
 
-The High Speed Rotary Paper Cutting Machine (Gear Type) is provided with One uptp Five Reel stand for cutting duplex board, craft paper and non-voven. Gear sets are provided to cut at exact required sizes. The High Speed Rotary Paper Cutting Machine (Gear Type) is built with heavy cast iron side wall and the cutting knife is of W.P.S. with 2 H.P. D.C. drive motor and panel board OR A.C. motor and A.C. variable speed drive.[2]
+The High Speed Rotary Paper Cutting Machine (Gear Type) is provided with One uptp Five Reel stand for cutting duplex board, craft paper and non-voven. Gear sets are provided to cut at exact required sizes. The High Speed Rotary Paper Cutting Machine (Gear Type) is built with heavy cast iron side wall and the cutting knife with 2 H.P. D.C. drive motor and panel board OR A.C. motor and A.C. variable speed drive.[2]
 
 ![](http://www.hariindustries.org/images/products/HighSpeedRotaryPaperCuttingMachineGear.JPG)
+
+Fig 2. HIGH SPEED ROTARY MACHINE
 
 
 ## **DIY Projects**
