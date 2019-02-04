@@ -69,7 +69,7 @@ The handle is fixed to the crank (sprocket). If the handle is rotated,
 
 3. When the cam pin is in extreme left position i.e. disengage position, the crank shaft will be at extreme top  position. Hence the cutter is in full cutting position and spring will be in full tension.
 
-4. When the cam pin is in extreme top position i.e. disengage position, the crank shaft will be at extreme right  position. Hence the cutter is in partial cutting position and the spring will be in partial tension. Thus the  paper cutting is achieved by the above four process of the Geneva and cutter.
+4. When the cam pin is in extreme top position i.e. disengage position, the crank shaft will be at extreme right  position. Hence the cutter is in partial cutting position and the spring will be in partial tension. Thus the  paper cutting is achieved by the above four process of the Geneva and cutter.[4]
 
 SL.NO|COMPONENTS OR PARTS USED|WORKING PRINCIPLE IDENTIFIED|LINKS|
 |-----|------------------------|----------------------------|-----|
