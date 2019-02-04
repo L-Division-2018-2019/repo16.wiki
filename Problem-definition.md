@@ -15,15 +15,15 @@ Asking question is a integral part of the entire Design process.
 <th>Use</th>
 </tr>
 <tr>
-<td><ul>1.How will the machine be used</ul><ul>2.What can be the budget</ul><ul>3.What age group will be using it</ul><ul>4.Will the machine be portable</ul></td>
+<td><ul>1.How will the machine be used?</ul><ul>2.What can be the budget?</ul><ul>3.What age group will be using it?</ul><ul>4.Will the machine be portable?</ul></td>
 <td>Client's Objective</td>
 </tr>
 <tr>
-<td><ul>1.How much space can it occupy</ul><ul>2.The machine should not have sharp edges</ul><ul>3.What should be the maximum weight of the machine</ul><ul>4.What should be the material of the machine</ul></td>
+<td><ul>1.How much space can it occupy?</ul><ul>2.The machine should not have sharp edges?</ul><ul>3.What should be the maximum weight of the machine?</ul><ul>4.What should be the material of the machine?</ul></td>
 <td>Constraints</td>
 </tr>
 <tr>
-<td><ul>1.In what dimensions will the paper be cut</ul><ul>2.How many papers can it cut in a minute</ul><ul>3.What will happen to the waste paper</ul><ul>4.What types of paper can it cut</ul></td>
+<td><ul>1.In what dimensions will the paper be cut?</ul><ul>2.How many papers can it cut in a minute?</ul><ul>3.What will happen to the waste paper?</ul><ul>4.What types of paper can it cut?</ul></td>
 <td>Function</td>
 </tr>
 </table>
