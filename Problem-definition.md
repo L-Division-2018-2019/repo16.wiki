@@ -48,6 +48,12 @@ Asking question is a integral part of the entire Design process.
 <td>3. The types of Blades to be used </td>
 <td> The machine should be safe to use</td>
 </tr>
+<tr>
+<td>1. Based on the page dimension </td>
+<td> The machine should cut atleast 4 pieces of the paper</td>
+</tr>
+<tr>
+
 </table> 
 
 ### **1.1 Prepare a list of design objectives**
