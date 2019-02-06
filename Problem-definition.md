@@ -135,8 +135,7 @@ Functions of the machine are:
 6. It should blink a red light after the work is done.
 Revised problem definition:
 
-**Version 1.3: Design a paper cutting machine which can cut the paper in the required dimension.The blades must not be exposed,it should alert the user when the paper is cut and the budget should not exceed Rs.3500.**
-
+**Version 1.3: Design a paper cutting machine which can cut the paper in the required dimension.The blades must not be exposed,it should alert the user about the progress of the process and not exceed 3500.**
 
 
 
