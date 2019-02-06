@@ -128,11 +128,11 @@ A function involves the following two components:
 Functions of the machine are:
 1. The machine should **cut** paper in the entered dimension.
 2. It should sense the entering of the paper.  
-3. It should check whether the given input by user is correct or not and display error if incorrect output is     given.
+3. It should check whether the given input by user is correct or not and display error if not.
 3. It should finish cutting the paper in less than a 2 minutes.
 4. It should display a message when the work is in progress.
 5. It should  indicate the **completion** of the paper cutting process.
-6. It will blink a red light after the work is done.
+6. It should blink a red light after the work is done.
 Revised problem definition:
 
 **Version 1.3: Design a paper cutting machine which can cut the paper in the required dimension.The blades must not be exposed,it should alert the user when the paper is cut and the budget should not exceed Rs.3500.**
