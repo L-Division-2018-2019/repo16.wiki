@@ -1,2 +1,17 @@
 # **Task 2.1**
  **Problem Definition:  Design a paper cutting machine which can cut the paper in the required dimension.The blades must not be exposed, it should alert the user about the start, progress and end of the process by producing a buzz. It should inform the user when wrong information is entered and the budget should not exceed Rs. 3500.**
+
+# **Task 2.2**
+
+ **Inputs and outputs of the system**
+
+<table>
+<tr>
+<th>Inputs</th>
+<th>Outputs</th>
+</tr>
+<tr>
+<td>**Energy**: Electrical energy</td>
+<td>Display the process of paper cutting i.e display the message when the paper is inserted, ask for the dimensions, display the message when the paper is being cut and when the the process is completed</td>
+</tr>
+<tr>
