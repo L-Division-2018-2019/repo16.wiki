@@ -11,7 +11,7 @@
 <th>Outputs</th>
 </tr>
 <tr>
-<td><th> Energy</th>: Electrical energy</td>
+<td> Energy: Electrical energy</td>
 <td>Display the process of paper cutting i.e display the message when the paper is inserted, ask for the dimensions, display the message when the paper is being cut and when the the process is completed</td>
 </tr>
 <tr>
