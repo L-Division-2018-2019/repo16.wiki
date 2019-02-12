@@ -32,4 +32,6 @@
 
 ### 2.3.1 The Functional Tree
 ### 2.3.2 Glass box representation 
-## Task 2.4 Morphological Chart
+## Task 2.4 
+
+**The Morphological Chart**
