@@ -25,7 +25,7 @@
 ## Task 2.3
 **The functions of the system**
 <table>
-<tr>1. Accept the paper.</tr>
-<tr>2. Accept the code.</tr>
-<tr>3. Cut the paper. </tr>
+<tr><td>1. Accept the paper.</td></tr>
+<tr><td>2. Accept the code.</td></tr>
+<tr><td>3. Cut the paper. </td></tr>
 </table>
