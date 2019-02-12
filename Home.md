@@ -14,6 +14,8 @@ Internet and Youtube
 ### **1. Geneva Mechanism**
  The design of paper cutting machine using Geneva mechanism is very useful to cut papers in equal and accurate  dimensions. Geneva drive is an indexing mechanism that converts the continuous motion into intermittent motion.  Due to the intermittent motion, the paper is moved between the time intervals of cutting periods. Then the paper  cutting is achieved by the crank and lever mechanism. The cutter will be back to its original position by the  spring effect.
 
+
+
 https://www.youtube.com/watch?v=k_qM_SpLixg
 
 ![Geneva mechanism](https://d2t1xqejof9utc.cloudfront.net/screenshots/pics/6248244b0ffdb8c2b0174142f93bb1ed/large.png)
