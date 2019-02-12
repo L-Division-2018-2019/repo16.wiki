@@ -3,7 +3,7 @@
 
 # **Task 2.2**
 
-** 2.2.1 Inputs and outputs of the system**
+**2.2.1 Inputs and outputs of the system**
 
 <table>
 <tr>
@@ -26,7 +26,7 @@ The Dimensions</td><td>The user will be alerted about the error in the entered d
 
 **2.2.2 Black Box Model**
 
-
+![](https://user-images.githubusercontent.com/46890807/52644866-aae53200-2f05-11e9-8641-e03de25ddebe.PNG)
 ## Task 2.3
 **The functions of the system**
 <table>
