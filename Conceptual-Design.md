@@ -15,10 +15,12 @@
 <td>Display the process of paper cutting i.e display the message when the paper is inserted, ask for the dimensions, display the message when the paper is being cut and when the the process is completed</td>
 </tr>
 <tr>
-<td>Material</td><td>.</td>
+<td>Material:
+Paper</td><td> Same paper cut into pieces as entered by the user.</td>
 </tr>
 <tr>
-<td>Data</td><td>.</td>
+<td>Data:
+The Dimensions</td><td>The user will be alerted about the error in the entered dimensions if exist.</td>
 </tr>
 </table>
 
