@@ -3,7 +3,7 @@
 
 # **Task 2.2**
 
- **Inputs and outputs of the system**
+** 2.2.1 Inputs and outputs of the system**
 
 <table>
 <tr>
@@ -23,6 +23,9 @@ Paper</td><td> Same paper cut into pieces as entered by the user.</td>
 The Dimensions</td><td>The user will be alerted about the error in the entered dimensions if exist.</td>
 </tr>
 </table>
+
+**2.2.2 Black Box Model**
+
 
 ## Task 2.3
 **The functions of the system**
