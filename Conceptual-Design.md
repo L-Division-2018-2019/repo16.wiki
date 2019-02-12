@@ -33,6 +33,8 @@ The Dimensions</td><td>The user will be alerted about the error in the entered d
 </table>
 
 ### 2.3.1 The Functional Tree
+
+![](https://user-images.githubusercontent.com/46890807/52644521-0236d280-2f05-11e9-8b19-0ee6f6c0e051.PNG)
 ### 2.3.2 Glass box representation 
 ## Task 2.4 
 
