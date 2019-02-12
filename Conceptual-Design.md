@@ -21,3 +21,11 @@
 <td>Data</td><td>.</td>
 </tr>
 </table>
+
+## Task 2.3
+**The functions of the system**
+<table>
+<tr>1. Accept the paper.</tr>
+<tr>2. Accept the code.</tr>
+<tr>3. Cut the paper. </tr>
+</table>
