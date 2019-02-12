@@ -29,3 +29,6 @@
 <tr><td>2. Accept the code.</td></tr>
 <tr><td>3. Cut the paper. </td></tr>
 </table>
+
+## 2.3.1 The Functional Tree
+## 2.3.2 Glass box representation 
