@@ -42,3 +42,14 @@ The Dimensions</td><td>The user will be alerted about the error in the entered d
 ## Task 2.4 
 
 **The Morphological Chart**
+
+<table>
+<tr><th>Functions</th><th>Mean 1</th><th> Mean 2</th><th>Mean 3</th></tr>
+<tr><td>Input Supply </td><td>AC Supply</td><td>DC Supply</td><td>Solar</td></tr>
+<tr><td>Sensor</td><td>IR Sensor</td><td>Object Sensor</td><td>LDR Photo Sensor</td></tr>
+<tr><td>Accepting Paper</td><td>Rollers</td><td>Sliders</td><td>Both</td></tr>
+<tr><td>Accepting Code</td><td>Button</td><td>Touch Screen</td><td>Voice</td></tr>
+<tr><td>Cutting The Paper</td><td>Razor Blade</td><td>Rotatory Cutter</td><td>Laser</td></tr>
+<tr><td>Indication</td><td>LCD Display</td><td>LED Light Blinking </td><td>Beep/Buzz Sound</td></tr>
+<tr><td>Movement</td><td>Movement Of Paper</td><td>Movement Of Cutter</td><td>Manual movement</td></tr>
+</table>
