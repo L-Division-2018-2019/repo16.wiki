@@ -41,7 +41,7 @@ The Dimensions</td><td>The user will be alerted about the error in the entered d
 
 ![](https://user-images.githubusercontent.com/46890807/52644521-0236d280-2f05-11e9-8b19-0ee6f6c0e051.PNG)
 ### 2.3.2 Glass box representation 
-![](https://user-images.githubusercontent.com/46890807/52759359-943bf980-3031-11e9-95fd-74ce0996d47b.PNG)
+![](https://user-images.githubusercontent.com/46890807/52761409-4e832f00-3039-11e9-8b57-8591ea51e221.PNG)
 ## Task 2.4 
 
 **The Morphological Chart**
