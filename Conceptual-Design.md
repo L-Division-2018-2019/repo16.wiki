@@ -1,5 +1,5 @@
 # **Task 2.1**
- **Problem Definition:  Design a paper cutting machine which can cut the paper in the required dimension.The blades must not be exposed, it should alert the user about the start, progress and end of the process by producing a buzz. It should inform the user when wrong information is entered and the budget should not exceed Rs. 3500.**
+ **Problem Definition:  Design a paper cutting machine which can cut the paper in the required dimension.The blades must not be exposed, it should alert the user about the start, progress and end of the process by producing a buzz. It should inform the user when wrong information is entered and the budget should not exceed Rs. 3500. It should be able to work on solar power when required.**
 
 # **Task 2.2**
 
@@ -30,9 +30,11 @@ The Dimensions</td><td>The user will be alerted about the error in the entered d
 ## Task 2.3
 **The functions of the system**
 <table>
-<tr><td>1. Accept the paper.</td></tr>
-<tr><td>2. Accept the code.</td></tr>
-<tr><td>3. Cut the paper. </td></tr>
+<tr><td>Accept the paper.</td></tr>
+<tr><td>Accept the dimensions.</td></tr>
+<tr><td>Verify the input</td></tr>
+<tr><td>Cut the paper. </td></tr>
+<tr><td>Indicate the user.</td></tr>
 </table>
 
 ### 2.3.1 The Functional Tree
