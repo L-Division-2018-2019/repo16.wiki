@@ -48,11 +48,11 @@ The Dimensions</td><td>The user will be alerted about the error in the entered d
 
 <table>
 <tr><th>Functions</th><th>Mean 1</th><th> Mean 2</th><th>Mean 3</th></tr>
-<tr><td>Input Supply </td><td>AC Supply</td><td>DC Supply</td><td>Solar</td></tr>
-<tr><td>Sensor</td><td>IR Sensor</td><td>Object Sensor</td><td>LDR Photo Sensor</td></tr>
-<tr><td>Accepting Paper</td><td>Rollers</td><td>Sliders</td><td>Belt Pulley</td></tr>
-<tr><td>Accepting Code</td><td>Button</td><td>Touch Screen</td><td>Voice</td></tr>
-<tr><td>Cutting The Paper</td><td>Razor Blade</td><td>Rotatory Cutter</td><td>Laser</td></tr>
-<tr><td>Indication</td><td>LCD Display</td><td>LED Light Blinking </td><td>Beep/Buzz Sound</td></tr>
-<tr><td>Movement</td><td>Movement Of Paper</td><td>Movement Of Cutter</td><td>Manual movement</td></tr>
+<tr><th>Input Supply </th><td>AC Supply</td><td>DC Supply</td><td>Solar</td></tr>
+<tr><th>Sensor</th><td>IR Sensor</td><td>Object Sensor</td><td>LDR Photo Sensor</td></tr>
+<tr><th>Accepting Paper</th><td>Rollers</td><td>Sliders</td><td>Belt Pulley</td></tr>
+<tr><th>Accepting Code</th><td>Button</td><td>Touch Screen</td><td>Voice</td></tr>
+<tr><th>Cutting The Paper</th><td>Razor Blade</td><td>Rotatory Cutter</td><td>Laser</td></tr>
+<tr><th>Indication</th><td>LCD Display</td><td>LED Light Blinking </td><td>Beep/Buzz Sound</td></tr>
+<tr><th>Movement</th><td>Movement Of Paper</td><td>Movement Of Cutter</td><td>Manual movement</td></tr>
 </table>
