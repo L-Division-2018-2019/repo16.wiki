@@ -1,5 +1,5 @@
 # **Task 2.1**
- **Problem Definition:  Design a paper cutting machine which can cut the paper in the required dimension.The blades must not be exposed, it should alert the user about the start, progress and end of the process by producing a buzz. It should inform the user when wrong information is entered and the budget should not exceed Rs. 3500. It should be able to work on solar power when required.**
+ **Problem Definition:  Design a paper cutting machine which can cut the paper in the required dimension.The blades must not be exposed, it should alert the user about the start, progress and end of the process by producing a buzz. It should inform the user when wrong information is entered and the budget should not exceed Rs. 3500.**
 
 # **Task 2.2**
 
