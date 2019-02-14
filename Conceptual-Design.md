@@ -20,7 +20,7 @@ Paper</td><td> Same paper cut into pieces as entered by the user.</td>
 </tr>
 <tr>
 <td>Data:
-The Dimensions</td><td>The user will be alerted about the error in the entered dimensions if exist.</td>
+The Dimensions</td><td>The user will be alerted about the error in the entered dimensions if it exceeds the limit.</td>
 </tr>
 </table>
 
