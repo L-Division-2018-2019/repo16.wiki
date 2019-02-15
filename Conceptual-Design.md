@@ -42,21 +42,21 @@ The Dimensions</td><td>The user will be alerted about the error in the entered d
 ![](https://user-images.githubusercontent.com/46890807/52644521-0236d280-2f05-11e9-8b19-0ee6f6c0e051.PNG)
 
 ### 2.3.2 Glass box representation 
-![](https://user-images.githubusercontent.com/46890807/52761538-b174c600-3039-11e9-8bbd-6b4e846f7c7c.PNG)
+![](https://user-images.githubusercontent.com/46890807/52865858-871f2780-3163-11e9-97fe-da8276807423.PNG)
 
 ## Task 2.4 
 
 **The Morphological Chart**
 
 <table>
-<tr><th>Functions</th><th>Mean 1</th><th> Mean 2</th><th>Mean 3</th></tr>
-<tr><th>Input Supply </th><td>AC Supply</td><td>DC Supply</td><td>Solar</td></tr>
-<tr><th>Sensor</th><td>IR Sensor</td><td>Object Sensor</td><td>LDR Photo Sensor</td></tr>
-<tr><th>Accepting Paper</th><td>Rollers</td><td>Sliders</td><td>Belt Pulley</td></tr>
-<tr><th>Accepting Code</th><td>Button</td><td>Touch Screen</td><td>Voice</td></tr>
-<tr><th>Cutting The Paper</th><td>Razor Blade</td><td>Rotatory Cutter</td><td>Laser</td></tr>
-<tr><th>Indication</th><td>LCD Display</td><td>LED Light Blinking </td><td>Beep/Buzz Sound</td></tr>
-<tr><th>Movement</th><td>Movement Of Paper</td><td>Movement Of Cutter</td><td>Manual movement</td></tr>
+<tr><th>Functions</th><th>Mean 1</th><th> Mean 2</th><th>Mean 3</th><th>Mean 4</th></tr>
+<tr><th>Input Supply </th><td>AC Supply</td><td>DC Supply</td><td>Solar</td><td>-</td></tr>
+<tr><th>Sensing</th><td>IR Sensor</td><td>Object Sensor</td><td>LDR Photo Sensor</td><td>UV Sensor</td></tr>
+<tr><th>Accepting Paper</th><td>Rollers</td><td>Sliders</td><td>Belt Pulley</td><td>Guillotine Parts </td></tr>
+<tr><th>Accepting Code</th><td>Button</td><td>Touch Screen</td><td>Voice</td><td>-</td></tr>
+<tr><th>Cutting The Paper</th><td>Razor Blade</td><td>Rotatory Cutter</td><td>Laser</td><td>Guillotine </td></tr>
+<tr><th>Indication</th><td>LCD Display</td><td>LED Light Blinking </td><td>Beep/Buzz Sound</td><td>Voice</td></tr>
+
 </table>
 
 ## Design Concepts:
