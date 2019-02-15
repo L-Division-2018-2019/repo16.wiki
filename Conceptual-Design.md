@@ -48,6 +48,7 @@ The Dimensions</td><td>The user will be alerted about the error in the entered d
 
 **The Morphological Chart**
 
+![](https://user-images.githubusercontent.com/46973590/52873678-96a76c00-3175-11e9-915b-c7d4e8b01f0d.png)
 
 ## Design Concepts:
 **The following are the designs that can be considered:**
