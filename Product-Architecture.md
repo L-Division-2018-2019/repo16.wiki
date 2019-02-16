@@ -59,18 +59,30 @@ Geometrical dimensions, degree of freedom, tolerances and constraints that must 
 <tr>
 <td>Energy Interaction </td>
 <td> *</td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>Data Interaction  </td>
 <td> *</td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>Material Interaction</td>
 <td> *</td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>Spatial Interaction</td>
 <td> * </td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 </tr>
 </table>
