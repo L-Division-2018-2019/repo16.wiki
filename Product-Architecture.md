@@ -147,8 +147,8 @@ Geometrical dimensions, degree of freedom, tolerances and constraints that must 
 
 <tr>
 <td></td>
+<td>Sub System 1</td>
 <td>Sub System 2</td>
-<td>Sub System 3</td>
 <td>Sub System 4</td>
 </tr>
 </tr>
@@ -189,14 +189,14 @@ Geometrical dimensions, degree of freedom, tolerances and constraints that must 
 <tr>
 <td></td>
 <td>Sub System</td>
-<td>1</td>
+<td>4</td>
 <td></td>
 
 <tr>
 <td></td>
+<td>Sub System 1</td>
 <td>Sub System 2</td>
 <td>Sub System 3</td>
-<td>Sub System 4</td>
 </tr>
 </tr>
 <tr>
