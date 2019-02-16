@@ -44,16 +44,17 @@ Geometrical dimensions, degree of freedom, tolerances and constraints that must 
 
 <table>
 <tr>
-<td>Sl. No.</td>
 <td></td>
+<td>Sub System</td>
+<td>1</td>
 <td></td>
-<td></td>
-</tr>
+
 <tr>
 <td></td>
 <td>Sub System 2</td>
 <td>Sub System 3</td>
 <td>Sub System 4</td>
+</tr>
 </tr>
 <tr>
 <td>Energy Interaction </td>
