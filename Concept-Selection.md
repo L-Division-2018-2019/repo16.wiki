@@ -102,28 +102,141 @@
 
 The Best Concept selected is 3.
 
-###**Justifications**
+### **Justifications**
 
 <table>
 <tr>
-<th>Objectives</th>
-<th>Weightage</th>
+<td>Design Idea No.</td>
+<td>Objective</td>
+<td>Score given</td>
+<td>Justification</td>
 </tr>
 <tr>
-<td>Safety</td>
-<td> 9</td>
+<td>1</td>
+<td> Safety</td>
+<td>9</td>
+<td></td>
 </tr>
 <tr>
-<td>Budget  </td>
-<td> 7</td>
+<td> </td>
+<td> Budget</td>
+<td>8</td>
+<td>Gears and rollers are expensive</td>
 </tr>
 <tr>
-<td>User Friendly </td>
-<td> 5</td>
+<td> </td>
+<td> User Friendly</td>
+<td>3</td>
+<td>The gear and rollers might wear off</td>
 </tr>
 <tr>
-<td>  Portable</td>
-<td> 3</td>
+<td> </td>
+<td> Portable</td>
+<td>5</td>
+<td>The parts might break while shifting from one location to other</td>
 </tr>
-<tr>
 </table>
+
+<table>
+<tr>
+<td>Design Idea No.</td>
+<td>Objective</td>
+<td>Score given</td>
+<td>Justification</td>
+</tr>
+<tr>
+<td>2</td>
+<td> Safety</td>
+<td>9</td>
+<td></td>
+</tr>
+<tr>
+<td> </td>
+<td> Budget</td>
+<td>8</td>
+<td>Gears and rollers are expensive</td>
+</tr>
+<tr>
+<td> </td>
+<td> User Friendly</td>
+<td>3</td>
+<td>The gear and rollers might wear off</td>
+</tr>
+<tr>
+<td> </td>
+<td> Portable</td>
+<td>5</td>
+<td>The parts might break while shifting from one location to other</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<td>Design Idea No.</td>
+<td>Objective</td>
+<td>Score given</td>
+<td>Justification</td>
+</tr>
+<tr>
+<td>3</td>
+<td> Safety</td>
+<td>9</td>
+<td></td>
+</tr>
+<tr>
+<td> </td>
+<td> Budget</td>
+<td>8</td>
+<td>Gears and rollers are expensive</td>
+</tr>
+<tr>
+<td> </td>
+<td> User Friendly</td>
+<td>3</td>
+<td>The gear and rollers might wear off</td>
+</tr>
+<tr>
+<td> </td>
+<td> Portable</td>
+<td>5</td>
+<td>The parts might break while shifting from one location to other</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<td>Design Idea No.</td>
+<td>Objective</td>
+<td>Score given</td>
+<td>Justification</td>
+</tr>
+<tr>
+<td>4</td>
+<td> Safety</td>
+<td>9</td>
+<td></td>
+</tr>
+<tr>
+<td> </td>
+<td> Budget</td>
+<td>8</td>
+<td>Gears and rollers are expensive</td>
+</tr>
+<tr>
+<td> </td>
+<td> User Friendly</td>
+<td>3</td>
+<td>The gear and rollers might wear off</td>
+</tr>
+<tr>
+<td> </td>
+<td> Portable</td>
+<td>5</td>
+<td>The parts might break while shifting from one location to other</td>
+</tr>
+</table>
+
+
+
