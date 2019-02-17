@@ -46,7 +46,7 @@ Geometrical dimensions, degree of freedom, tolerances and constraints that must 
 <tr>
 <td></td>
 <td>Sub System 1</td>
-
+</tr>
 
 
 <tr>
