@@ -93,9 +93,9 @@ Geometrical dimensions, degree of freedom, tolerances and constraints that must 
 <table>
 <tr>
 
-<td colspan=4 >Sub System 2</td>
+<td align="center" colspan=4 >Sub System 2</td>
 
-<td></td>
+
 
 <tr>
 <td></td>
