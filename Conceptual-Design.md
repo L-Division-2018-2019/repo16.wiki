@@ -54,7 +54,7 @@ The Dimensions</td><td>The user will be alerted about the error in the entered d
 **The following are the designs that can be considered:**
 
 **Design 1**
-
+![](https://user-images.githubusercontent.com/46973590/52917437-875d2580-3311-11e9-9b74-768fcddcc4a2.jpg)
 
 **Design 2**
 
