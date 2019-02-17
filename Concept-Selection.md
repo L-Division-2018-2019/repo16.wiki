@@ -240,6 +240,8 @@ The Best Concept selected is 3.
 
 **## Selected design**
 
+![](https://user-images.githubusercontent.com/46973590/52917644-0d7a6b80-3314-11e9-9ebb-da902c21d8ec.jpg)
+
 
 
 
