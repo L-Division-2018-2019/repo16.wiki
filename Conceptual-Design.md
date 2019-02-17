@@ -54,15 +54,11 @@ The Dimensions</td><td>The user will be alerted about the error in the entered d
 **The following are the designs that can be considered:**
 
 **Design 1**
-![1. Geneva Mechanism](https://user-images.githubusercontent.com/46890807/52760460-9d2eca00-3035-11e9-921e-16c4bcb84a13.PNG)
 
 
 **Design 2**
-![2. Arduino](https://user-images.githubusercontent.com/46890807/52760515-cb140e80-3035-11e9-8a2e-f7f7d73d2965.PNG)
 
 
 **Design 3**
-![3. Laser Beam](https://user-images.githubusercontent.com/46890807/52760583-16c6b800-3036-11e9-9b52-d6b2816099c9.PNG)
 
 **Design 4**
-![4. Maunal](https://user-images.githubusercontent.com/46890807/52760654-555c7280-3036-11e9-9c15-0e5176557d8c.PNG)
