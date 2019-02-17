@@ -57,7 +57,7 @@ The Dimensions</td><td>The user will be alerted about the error in the entered d
 ![](https://user-images.githubusercontent.com/46973590/52917437-875d2580-3311-11e9-9b74-768fcddcc4a2.jpg)
 
 **Design 2**
-https://user-images.githubusercontent.com/46973590/52917457-bffcff00-3311-11e9-94c5-ff92ba6373ee.jpg
+![](https://user-images.githubusercontent.com/46973590/52917457-bffcff00-3311-11e9-94c5-ff92ba6373ee.jpg)
 
 **Design 3**
 
