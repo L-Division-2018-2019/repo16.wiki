@@ -115,13 +115,13 @@ The Best Concept selected is 3.
 <td>1</td>
 <td> Safety</td>
 <td>9</td>
-<td></td>
+<td>The machine parts are not completely covered</td>
 </tr>
 <tr>
 <td> </td>
 <td> Budget</td>
 <td>8</td>
-<td>Gears and rollers are expensive</td>
+<td>Gears and rollers are expensive than that used in the datum</td>
 </tr>
 <tr>
 <td> </td>
@@ -133,7 +133,7 @@ The Best Concept selected is 3.
 <td> </td>
 <td> Portable</td>
 <td>5</td>
-<td>The parts might break while shifting from one location to other</td>
+<td>The parts might break while shifting from one location to other since the parts are not totally covered</td>
 </tr>
 </table>
 
@@ -148,25 +148,25 @@ The Best Concept selected is 3.
 <td>2</td>
 <td> Safety</td>
 <td>9</td>
-<td></td>
+<td>The lasers used can be harmful</td>
 </tr>
 <tr>
 <td> </td>
 <td> Budget</td>
 <td>8</td>
-<td>Gears and rollers are expensive</td>
+<td>The lasers are expensive to the inputs used in datum</td>
 </tr>
 <tr>
 <td> </td>
 <td> User Friendly</td>
 <td>3</td>
-<td>The gear and rollers might wear off</td>
+<td>The lasers</td>
 </tr>
 <tr>
 <td> </td>
 <td> Portable</td>
 <td>5</td>
-<td>The parts might break while shifting from one location to other</td>
+<td>The machine will be heavy to shift</td>
 </tr>
 </table>
 
@@ -182,28 +182,27 @@ The Best Concept selected is 3.
 <td>3</td>
 <td> Safety</td>
 <td>9</td>
-<td></td>
+<td>Since the parts are covered and place properly it is safe</td>
 </tr>
 <tr>
 <td> </td>
 <td> Budget</td>
 <td>8</td>
-<td>Gears and rollers are expensive</td>
+<td>The sliders used are pocket frindly</td>
 </tr>
 <tr>
 <td> </td>
 <td> User Friendly</td>
 <td>3</td>
-<td>The gear and rollers might wear off</td>
+<td>By just giving the input in the ardiuno it is easy to use</td>
 </tr>
 <tr>
 <td> </td>
 <td> Portable</td>
 <td>5</td>
-<td>The parts might break while shifting from one location to other</td>
+<td>The parts are light and tightly screwed, hence portable</td>
 </tr>
 </table>
-
 
 <table>
 <tr>
@@ -213,30 +212,32 @@ The Best Concept selected is 3.
 <td>Justification</td>
 </tr>
 <tr>
-<td>4</td>
+<td>2</td>
 <td> Safety</td>
 <td>9</td>
-<td></td>
+<td>The lasers used can be harmful</td>
 </tr>
 <tr>
 <td> </td>
 <td> Budget</td>
 <td>8</td>
-<td>Gears and rollers are expensive</td>
+<td>The lasers are expensive to the inputs used in datum</td>
 </tr>
 <tr>
 <td> </td>
 <td> User Friendly</td>
 <td>3</td>
-<td>The gear and rollers might wear off</td>
+<td>The lasers</td>
 </tr>
 <tr>
 <td> </td>
 <td> Portable</td>
 <td>5</td>
-<td>The parts might break while shifting from one location to other</td>
+<td>The machine will be heavy to shift</td>
 </tr>
 </table>
+
+
 
 **## Selected design**
 
