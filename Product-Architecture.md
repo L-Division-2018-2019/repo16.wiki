@@ -28,19 +28,19 @@
 
 ### **Material Interactions** : 
 
-While accepting the paper material interaction will happen between the person who is inserting and the machine.
+Paper movement is the basic material interaction that takes place. 
 
 ### **Energy Interaction:**
 
-Electrical energy is converted into mechanical energy using the gene mechanism.
+Electrical energy is the basic energy interaction that takes place.
 
 ### **Data Interaction:**
 
-While accepting the dimension to be cut data interaction occurs.
+The input given by the user i.e dimension and quantity is the data interaction.
 
 ### **Spatial Interaction:**
 
-As per at the user need he gives the geometrical dimension to paper with the help of data interaction.
+Spatial interaction of no sort takes place.
 
 <table>
 <tr>
