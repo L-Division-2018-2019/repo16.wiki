@@ -28,19 +28,19 @@
 
 ### **Material Interactions** : 
 
-Solids,Liquids and Gases that flow from one sub system to next.
+While accepting the paper material interaction will happen between the person who is inserting and the machine.
 
 ### **Energy Interaction:**
 
-Energies that must be transmitted or shielded between sub systems.
+Electrical energy is converted into mechanical energy using the gene mechanism.
 
 ### **Data Interaction:**
 
-Signals (tactile, acoustic, electrical,visual,etc.) that must be processed from one sub system to the next.
+While accepting the dimension to be cut data interaction occurs.
 
 ### **Spatial Interaction:**
 
-Geometrical dimensions, degree of freedom, tolerances and constraints that must be maintained between the sub systems.
+As per at the user need he gives the geometrical dimension to paper with the help of data interaction.
 
 <table>
 <tr>
@@ -185,9 +185,6 @@ Geometrical dimensions, degree of freedom, tolerances and constraints that must 
 <table>
 <tr>
 <td align="center" colspan=4 >Cutting</td>
-<td></td>
-<td></td>
-<td></td>
 
 <tr>
 <td></td>
