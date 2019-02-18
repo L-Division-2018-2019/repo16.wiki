@@ -28,19 +28,19 @@
 
 ### **Material Interactions** : 
 
-Paper movement is the basic material interaction that takes place. 
+While accepting the paper material interaction will happen between the person who is inserting and the machine.
 
 ### **Energy Interaction:**
 
-Electrical energy is the basic energy interaction that takes place.
+Electrical energy is converted into mechanical energy using the gene mechanism.
 
 ### **Data Interaction:**
 
-The input given by the user i.e dimension and quantity is the data interaction.
+While accepting the dimension to be cut data interaction occurs.
 
 ### **Spatial Interaction:**
 
-Spatial interaction of no sort takes place.
+As per at the user need he gives the geometrical dimension to paper with the help of data interaction.
 
 <table>
 <tr>
@@ -87,8 +87,7 @@ Spatial interaction of no sort takes place.
 </table>
 
 ### **Explanation**
-Energy interaction takes place between all the subsystems since electrical energy is a basic need for functioning of all the other sub-systems. Data Interaction is required while notify and cutting as they take place on the basis of the dimensions and quantity given by the user. No paper is required for notifying and accepting dimensions but required while cutting. No spatial Interaction of any sort takes place.
-
+Energy interaction takes place between all the subsystems since electrical energy is a basic need for functioning of all the other subsystems.
 
 <table>
 <tr>
@@ -136,7 +135,6 @@ Energy interaction takes place between all the subsystems since electrical energ
 </table>
 
 ### **Explanation**
-Energy is a basic requirement is the entire process.  Notifying the user and cutting the paper requires data that the user gives but paper is accept with any data. No sort of material and spatial interaction is taking place between accepting dimensions and the other sub-systems.
 
 
 <table>
@@ -154,7 +152,7 @@ Energy is a basic requirement is the entire process.  Notifying the user and cut
 <tr>
 <td>Energy Interaction </td>
 <td> ✓</td>
-<td> ✕</td>
+<td> ✓</td>
 <td> ✓</td>
 
 </tr>
@@ -183,7 +181,6 @@ Energy is a basic requirement is the entire process.  Notifying the user and cut
 </table>
 
 ### **Explanation**
-Energy interaction is taking place between all subsystems. Data interaction takes place in accepting dimension and cutting but not in accepting paper. Material and spatial interaction between notifying and other three sub-systems do not take place.
 
 <table>
 <tr>
@@ -228,4 +225,3 @@ Energy interaction is taking place between all subsystems. Data interaction take
 </table>
 
 ### **Explanation**
-Cutting requires energy from all the sub systems. Data interaction is also another basic requirement for cutting as dimensions and quantity are required. Material interaction takes place only between accepting paper and cutting and not elsewhere. Spatial interaction of no sort takes place. 
