@@ -21,7 +21,7 @@
 <td>4.  </td>
 <td> Cutting</td>
 </tr>
-<tr>
+
 </table>
 
 ## **Interaction Details:**
@@ -44,7 +44,7 @@ As per at the user need he gives the geometrical dimension to paper with the hel
 
 <table>
 <tr>
-<td align="center" colspan=4 >Accepting Paper</td>
+<th align="center" colspan=4 >Accepting Paper</th>
 </tr>
 
 
@@ -57,7 +57,7 @@ As per at the user need he gives the geometrical dimension to paper with the hel
 </tr>
 <tr>
 <td>Energy Interaction </td>
-<td> ✕</td>
+<td> ✓</td>
 <td> ✓</td>
 <td> ✓</td>
 
@@ -87,7 +87,7 @@ As per at the user need he gives the geometrical dimension to paper with the hel
 </table>
 
 ### **Explanation**
-
+Energy interaction takes place between all the subsystems since electrical energy is a basic need for functioning of all the other subsystems.
 
 <table>
 <tr>
@@ -105,7 +105,7 @@ As per at the user need he gives the geometrical dimension to paper with the hel
 </tr>
 <tr>
 <td>Energy Interaction </td>
-<td> ✕</td>
+<td> ✓</td>
 <td> ✓</td>
 <td> ✓</td>
 
