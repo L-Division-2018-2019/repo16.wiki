@@ -44,15 +44,15 @@ Geometrical dimensions, degree of freedom, tolerances and constraints that must 
 
 <table>
 <tr>
-<td align="center" colspan=4 >Sub System 1</td>
+<td align="center" colspan=4 >Accepting Paper</td>
 </tr>
 
 
 <tr>
 <td></td>
-<td>Sub System 2</td>
-<td>Sub System 3</td>
-<td>Sub System 4</td>
+<td>Accepting Dimension</td>
+<td>Notifying</td>
+<td>Cutting</td>
 </tr>
 </tr>
 <tr>
@@ -92,15 +92,15 @@ Geometrical dimensions, degree of freedom, tolerances and constraints that must 
 <table>
 <tr>
 
-<td align="center" colspan=4 >Sub System 2</td>
+<td align="center" colspan=4 >Accepting Dimension</td>
 
 
 
 <tr>
 <td></td>
-<td>Sub System 1</td>
-<td>Sub System 3</td>
-<td>Sub System 4</td>
+<td>Accepting Paper</td>
+<td>Notifying</td>
+<td>Cutting</td>
 </tr>
 </tr>
 <tr>
@@ -139,14 +139,14 @@ Geometrical dimensions, degree of freedom, tolerances and constraints that must 
 
 <table>
 <tr>
-<td align="center" colspan=4 >Sub System 3</td>
+<td align="center" colspan=4 >Notifying</td>
 </tr>
 
 <tr>
 <td></td>
-<td>Sub System 1</td>
-<td>Sub System 2</td>
-<td>Sub System 4</td>
+<td>Accepting Paper</td>
+<td>Accepting Dimension</td>
+<td>Cutting</td>
 </tr>
 </tr>
 <tr>
@@ -184,16 +184,16 @@ Geometrical dimensions, degree of freedom, tolerances and constraints that must 
 
 <table>
 <tr>
+<td align="center" colspan=4 >Cutting</td>
 <td></td>
-<td>Sub System</td>
-<td>4</td>
+<td></td>
 <td></td>
 
 <tr>
 <td></td>
-<td>Sub System 1</td>
-<td>Sub System 2</td>
-<td>Sub System 3</td>
+<td>Accepting Paper</td>
+<td>Accepting Dimension</td>
+<td>Notifying</td>
 </tr>
 </tr>
 <tr>
