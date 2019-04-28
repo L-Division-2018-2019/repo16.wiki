@@ -1,5 +1,13 @@
 
 #                                         PAPER CUTTING MACHINE
+## Team Details:
+**Team NO.**: 16
+1) Sajal Porwal-1220
+2) Sakshi Jha-1221
+3) Rohit Kulkarni-1216
+4) Smrithi Rane-1270
+
+**Team Mentor**: Sushma.V
 
 ## **Need Statement**
 
