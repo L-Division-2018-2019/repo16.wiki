@@ -7,11 +7,19 @@
 ![](https://user-images.githubusercontent.com/46973590/56867682-ba085600-6a05-11e9-9f22-b5a8d9b7cf13.png)
 
  ## **Circuit Diagram:**
+### 1) Accepting the paper
+![](https://user-images.githubusercontent.com/46973590/56867736-82e67480-6a06-11e9-93d1-7e4653607c43.png)
 
-![](https://user-images.githubusercontent.com/46973590/54302008-134b3000-45e6-11e9-814e-98c87fa8baee.png)
+### 2) Accepting Dimension
+![](https://user-images.githubusercontent.com/46973590/56867730-65b1a600-6a06-11e9-9e1b-514a9f453515.png)
+
+### 3) Cutting
+![](https://user-images.githubusercontent.com/46973590/56867743-9a256200-6a06-11e9-84b6-616478762247.png)
+
+### 4) Notifying
+![](https://user-images.githubusercontent.com/46973590/56867748-add0c880-6a06-11e9-8aad-3fdf758f560a.png)
 
 ## **Flow Chart of the working of the model:**
-![](https://user-images.githubusercontent.com/46973590/54521456-fa010580-4990-11e9-8508-c2bd18a006e8.png)
 
 ## **Bill Of the Materials:**
 
