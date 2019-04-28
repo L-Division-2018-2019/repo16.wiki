@@ -5,7 +5,7 @@ A Roller( 3 wheels) are used to accept the paper and move it forward. The Roller
 ## Interaction Aspect:
 ![](https://user-images.githubusercontent.com/46890807/56865607-b1a42100-69ed-11e9-95df-e2c68148c740.PNG)
 ## Circuit Diagram
-
+![](https://user-images.githubusercontent.com/46973590/56866263-d2bc4000-69f4-11e9-81b2-76839bca7486.png)
 ## Program
 **const int stepPin = 3; **
 
