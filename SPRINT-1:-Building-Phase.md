@@ -6,5 +6,41 @@ A Roller( 3 wheels) are used to accept the paper and move it forward. The Roller
 ![](https://user-images.githubusercontent.com/46890807/56865607-b1a42100-69ed-11e9-95df-e2c68148c740.PNG)
 
 ## Program
+**const int stepPin = 3; **
+
+**const int dirPin = 4; **
+ 
+**void setup() {**
+
+  **// Sets the two pins as Outputs**
+
+  **pinMode(stepPin,OUTPUT); **
+
+  **pinMode(dirPin,OUTPUT);**
+
+**}**
+
+**void loop() {**
+
+  **digitalWrite(dirPin,HIGH); // Enables the motor to move in a particular direction**
+
+  **// Makes 200 pulses for making one full cycle rotation**
+
+  **for(int x = 0; x < 1000 ; x++) **
+
+  **{**
+
+    **digitalWrite(stepPin,HIGH); **
+
+    **delayMicroseconds(500); **
+
+    **digitalWrite(stepPin,LOW); **
+
+    **delayMicroseconds(500); **
+
+  **}**
+
+  **delay(1000); // One second delay**
+
 
  
