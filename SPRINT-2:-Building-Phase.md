@@ -5,4 +5,6 @@ A bluetooth module has been used to accept dimensions. A mobile app has been cre
 
 ### Interaction Aspect:
 ![](https://user-images.githubusercontent.com/46890807/56865482-21b1a780-69ec-11e9-8b96-2c05b0bea311.PNG)
+### Circuit:
+
 ### Program:
