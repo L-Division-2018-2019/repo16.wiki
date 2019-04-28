@@ -4,6 +4,7 @@ The use of Rack and Pinion is done in this sub system. The Blade that cuts the p
 ## Interaction Aspects:
 ![](https://user-images.githubusercontent.com/46890807/56864768-e6ab7600-69e3-11e9-8d71-5717f830e9e1.PNG)
 ## Circuit Diagram
+![](https://user-images.githubusercontent.com/46973590/56867178-0355a700-6a00-11e9-9641-dfe14a8547ea.png)
 ## Sub-system:
 ![](https://user-images.githubusercontent.com/46890807/56866347-ae149800-69f5-11e9-9700-d7c367f64886.png)
 ## Program
