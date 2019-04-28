@@ -37,3 +37,9 @@ The use of Rack and Pinion is done in this sub system. The Blade that cuts the p
 
 
 *******
+## Bill Of Material:
+|SL.NO|PART NAME|MATERIAL WITH WHICH THE PART IS MADE UP OFF|DESCRIPTION ABOUT PART|QUANTITY REQUIRED|FABRICATION IF NEEDED|
+|-----|---------|-------------------------------------------|----------------------|-----------------|---------------------|
+
+|1|CUTTER|HIGH CARBON STEEL,HIGH SPEED STEEL|DEVICE USED TO CUT PAPER|1||
+
