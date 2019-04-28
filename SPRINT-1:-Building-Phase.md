@@ -4,6 +4,7 @@ This phase includes the assembly of a wooden board. Two C-Channels is drilled on
 A Roller( 3 wheels) are used to accept the paper and move it forward. The Rollers are attached to a steel rod. The rod is in-turn is connected to the Stepper Motor (Nema 17). The rotation of the stepper motor leads to rotation of the roller.
 ## Interaction Aspect:
 ![](https://user-images.githubusercontent.com/46890807/56865607-b1a42100-69ed-11e9-95df-e2c68148c740.PNG)
+## Circuit Diagram
 
 ## Program
 **const int stepPin = 3; **
