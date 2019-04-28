@@ -42,5 +42,10 @@ void loop() {
   lcd.print(millis() / 1000);
 
 }
+## Bill Of Material:
+|SL.NO|PART NAME|MATERIAL WITH WHICH THE PART IS MADE UP OFF|DESCRIPTION ABOUT PART|QUANTITY REQUIRED|FABRICATION IF NEEDED|
+|-----|---------|-------------------------------------------|----------------------|-----------------|---------------------|
+|1|O LED DISPLAY|ORGANIC MOLECULES OR POLYMERS|FLAT SCREEN DISPLAY SIMILAR TO LCD, IT HAS SIX LAYERS|1||
+
 
 
