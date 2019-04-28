@@ -3,6 +3,7 @@
 ### Interaction Aspects:
 ![](https://user-images.githubusercontent.com/46890807/56865104-d2697800-69e7-11e9-8df3-e35c77b9257a.PNG)
 ### Circuit Diagram
+![](https://user-images.githubusercontent.com/46973590/56867063-8fff6580-69fe-11e9-8660-ec32aeaff81b.png)
 ### Sub-System Photo:
 ![](https://user-images.githubusercontent.com/46890807/56866326-65f57580-69f5-11e9-926d-cd589c636782.png)
 ### Program:
