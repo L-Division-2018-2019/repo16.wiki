@@ -20,6 +20,17 @@
 ![](https://user-images.githubusercontent.com/46973590/56867748-add0c880-6a06-11e9-8aad-3fdf758f560a.png)
 
 ## **Flow Chart of the working of the model:**
+### 1) Accepting paper 
+![](https://user-images.githubusercontent.com/46973590/56867875-bde9a780-6a08-11e9-83a1-591ee5e5e1b8.png)
+
+### 2) Accepting dimension
+![](https://user-images.githubusercontent.com/46973590/56867890-f5585400-6a08-11e9-8166-b1d215b0c238.png)
+
+### 3)Cutting
+![](https://user-images.githubusercontent.com/46973590/56867886-e07bc080-6a08-11e9-9e6c-8dfb4c50520a.png)
+
+### 4)Notifying
+![](https://user-images.githubusercontent.com/46973590/56867892-0903ba80-6a09-11e9-8055-b7c8906ea4a9.png)
 
 ## **Bill Of the Materials:**
 
