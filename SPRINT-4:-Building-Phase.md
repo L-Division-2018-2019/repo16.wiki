@@ -1,4 +1,4 @@
-#  SPRINT 2: Cutting The Paper
+#  SPRINT 4: Cutting The Paper
 ## Fabrication Plan: 
 The use of Rack and Pinion is done in this sub system. The Blade that cuts the paper is attached to the rack in a vertical manner. The pinion is connected to a DC motor which turns in clockwise and Anticlockwise direction leading to the working of rack and pinion.
 ## Interaction Aspects:
