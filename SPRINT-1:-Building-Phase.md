@@ -9,6 +9,7 @@ A Roller( 3 wheels) are used to accept the paper and move it forward. The Roller
 **const int stepPin = 3; **
 
 **const int dirPin = 4; **
+
  
 **void setup() {**
 
@@ -42,5 +43,3 @@ A Roller( 3 wheels) are used to accept the paper and move it forward. The Roller
 
   **delay(1000); // One second delay**
 
-
- 
