@@ -1,4 +1,5 @@
 ## SYSTEM
+![](https://user-images.githubusercontent.com/46973590/56867510-93e1b680-6a03-11e9-8c38-4cd9cdd82ad1.jpg)
 ## FLOW CHART 
 ![](https://user-images.githubusercontent.com/46973590/56866144-a48a3080-69f3-11e9-9894-456d6dd36616.png)
 ## CIRCUIT DIAGRAM
