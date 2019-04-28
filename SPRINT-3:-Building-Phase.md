@@ -2,6 +2,9 @@
 ### Fabrication Plan: A 16*2 Liquid Crystal Display Module is used to notify the user about the completion and processing of the process. 
 ### Interaction Aspects:
 ![](https://user-images.githubusercontent.com/46890807/56865104-d2697800-69e7-11e9-8df3-e35c77b9257a.PNG)
+### Circuit Diagram
+### Sub-System Photo:
+![](https://user-images.githubusercontent.com/46890807/56866326-65f57580-69f5-11e9-926d-cd589c636782.png)
 ### Program:
 
 **#include <LiquidCrystal.h>**
@@ -20,4 +23,23 @@
 
   
   **lcd.print("Processing!!");**
+}
+
+
+
+void loop() {
+
+  // set the cursor to column 0, line 1
+
+
+  // (note: line 1 is the second row, since counting begins with 0):
+
+  lcd.setCursor(0, 1);
+
+  // print the number of seconds since reset:
+
+  lcd.print(millis() / 1000);
+
+}
+
 
