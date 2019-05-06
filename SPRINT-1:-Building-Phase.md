@@ -51,5 +51,5 @@ A Roller( 3 wheels) are used to accept the paper and move it forward. The Roller
 |SL.NO|PART NAME|MATERIAL WITH WHICH THE PART IS MADE UP OFF|DESCRIPTION ABOUT PART|QUANTITY REQUIRED|FABRICATION IF NEEDED|
 |-----|---------|-------------------------------------------|----------------------|-----------------|---------------------|
 |1|WOODEN BLOCK|WOOD||1||
-|2|FOAM SHEET|EXTRUDED POLYSTERENE FOAM|1||
-|3|L-CHANNEL|ALUMINIUM|2||
+|2|FOAM SHEET|EXTRUDED POLYSTERENE FOAM|USED AS A SUPPORT FOR ROLLING PAPER|1||
+|3|L-CHANNEL|ALUMINIUM|TO HOLD THE FOAM SHEET|2||
