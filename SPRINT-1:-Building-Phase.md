@@ -6,7 +6,7 @@ A Roller( 3 wheels) are used to accept the paper and move it forward. The Roller
 ![](https://user-images.githubusercontent.com/46890807/56865607-b1a42100-69ed-11e9-95df-e2c68148c740.PNG)
 
 ## Circuit Diagram
-![](https://user-images.githubusercontent.com/46973590/56866263-d2bc4000-69f4-11e9-81b2-76839bca7486.png)
+![](https://user-images.githubusercontent.com/46973590/57210886-eae71d00-6ffb-11e9-9d88-69ecb73f56d8.png)
 ## Sub-System Photo:
 ![](https://user-images.githubusercontent.com/46890807/56866378-077cc700-69f6-11e9-8a67-08ab85b2d828.png)
 ## Program
